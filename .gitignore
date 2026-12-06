@@ -16,6 +16,9 @@ catboost_info/
 
 # Data (too large for git)
 data/
+saved/
+created/
+catboost_info/
 *.parquet
 *.csv
 
